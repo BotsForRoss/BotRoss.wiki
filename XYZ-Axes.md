@@ -37,3 +37,22 @@ Each motor driver must have its current limit set. Failing to set the current li
 1. Connect the motor power supply.
 1. Measure the FAULT pin. If it is low, the driver is damaged.
 1. Measure the reference voltage using the top of the potentiometer and motor GND. Adjust the potentiometer so that the reference voltage reads 750 mV.
+
+## Selecting a microstep resolution
+
+The motor driver can be configured to microstep the motor on each pulse. Use the `M0`, `M1`, `M2` pins on the motor driver to select the microstep resolution.
+
+| MODE0 | MODE1 | MODE2 | Microstep Resolution |
+|-------|-------|-------|----------------------|
+| Low   | Low   | Low   | Full step            |
+| High  | Low   | Low   | Half step            |
+| Low   | High  | Low   | 1/4 step             |
+| High  | High  | Low   | 1/8 step             |
+| Low   | Low   | High  | 1/16 step            |
+| High  | Low   | High  | 1/32 step            |
+| Low   | High  | High  | 1/32 step            |
+| High  | High  | High  | 1/32 step            |
+
+After setting the microstep resolution, set the `STEPPER_PULSES_PER_STEP` variable in [config.py](https://github.com/BotsForRoss/PyCNC/blob/master/cnc/config.py) to be the reciprocal. Failing to keep this variable up-to-date can cause the driver to send too high of a pulse rate to the motor.
+
+Increasing the number of pulses per step also increases the computation time for each movement g-code command. For example, a `G1 X10 F1000` command takes 32 times longer to process using 1/32 step resolution than it does using full step resolution. This can cause pauses between commands. To achieve the same pulses per millimeter as the original PyCNC config, use 1/4 step resolution.
