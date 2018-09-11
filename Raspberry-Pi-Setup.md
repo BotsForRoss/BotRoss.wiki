@@ -9,7 +9,7 @@ These two sites were used for reference:
 This assumes you have
 
 - A raspberry pi
-- An SD card with Raspbian (I'm using [Raspbian Stretch](https://www.raspberrypi.org/downloads/raspbian/) Lite)
+- An SD card with [Raspbian Stretch](https://www.raspberrypi.org/downloads/raspbian/)
 
 ## Before first boot
 
@@ -30,9 +30,9 @@ network={
     key_mgmt=WPA-PSK
 }
 ```
-This `wpa_supplicant` file format is specific to Raspbian Stretch and common wifi settings.
+This `wpa_supplicant` is specific to Raspbian Stretch and common wifi settings.
 Multiple networks can be defined.
-Note that the wifi adapter for the Pi 3 and most dongles do not support 5 GHz networks.
+Note that 5 GHz networks are not supported on the Raspberry Pi (except Pi 3 Model B+) or on most wifi dongles.
 
 ## Remoting in
 
@@ -46,19 +46,8 @@ Log in with user `pi` and password `raspberry`. Change the password immediately 
 
 ## Next steps
 
-If using Raspbian Stretch Lite, some additional setup is required:
-```bash
-sudo apt-get install python-dev python-pip gcc -y
-curl https://bootstrap.pypa.io/get-pip.py | sudo python3
-```
+Run the [setup_pi script](https://github.com/BotsForRoss/BotRoss/blob/master/setup_pi.sh) to get the repositories and install dependencies.
 
-Use these commands to set up the project.
 ```bash
-mkdir workspace
-cd workspace
-git clone https://github.com/BotsForRoss/BotRoss.git
-cd BotRoss
-pip3 install -r requirements.txt
+curl https://raw.githubusercontent.com/BotsForRoss/BotRoss/master/setup_pi.sh | bash
 ```
-
-Remember to use `python3` to run scripts (not just `python`).
