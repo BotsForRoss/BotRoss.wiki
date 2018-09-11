@@ -19,7 +19,7 @@ Enable SSH by adding an empty file to the drive named `ssh`.
 
 ### Wifi setup
 
-The pi can optionally be accessed over wifi. The Raspberry Pi 3 comes with a wifi adapter. Other models can use a wifi dongle.
+The pi can optionally be accessed over wifi. The Raspberry Pi 3 comes with a wifi adapter. Other models can use a wifi dongle. You can skip this step by plugging the Pi into a router instead.
 
 Set the pi up to automatically connect to wifi by adding a file named `wpa_supplicant.conf`:
 ```conf
