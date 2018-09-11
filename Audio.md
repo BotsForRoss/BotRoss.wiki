@@ -5,7 +5,8 @@ Here is the short version of this [guide](https://www.sigmdel.ca/michel/ha/rpi/b
 
 ### Prepare
 
-First prepare to use bluetooth on a fresh OS with these commands:
+The bluetooth support that comes with Raspbian Stretch must first be patched with the following commands.
+This step is already done by the [setup script](https://github.com/BotsForRoss/BotRoss/blob/master/setup_pi.sh).
 ```bash
 sudo apt-get update && sudo apt-get upgrade -y
 sudo sed -i 's|^ExecStart=/usr/lib/bluetooth/bluetoothd$|ExecStart=/usr/lib/bluetooth/bluetoothd --noplugin=sap|' \
