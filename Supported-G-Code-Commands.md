@@ -2,8 +2,8 @@ TODO: Fill in each section with details.
 
 * [G0 - Rapid Move](#g0---rapid-move)
 * [G1 - Linear Move](#g1---linear-move)
-* [G2 - Circular Move, Clockwise](g2---circular-move,-clockwise)
-* [G3 - Circular Move, Counter-clockwise](g3---circular-move,-counter-clockwise)
+* [G2 - Circular Move, Clockwise](g2---circular-move-clockwise)
+* [G3 - Circular Move, Counter-clockwise](g3---circular-move-counter-clockwise)
 * [G4 - Dwell](g4---dwell)
 * [G17 - XY Plane Select](g17---xy-plane-select)
 * [G18 - ZX Plane Select](g18---zx-plane-select)
