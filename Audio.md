@@ -66,7 +66,7 @@ Connection successful
 
 Configure `aplay` to automatically output to the device.
 
-Create a file `~/.asoundrc`:
+Create a file in `/root/` called `.asoundrc`:
 ```
 pcm.!default {
   type plug 
@@ -78,8 +78,9 @@ pcm.!default {
 }
 ```
 
-Play audio with `aplay something.wav`
+Play audio with `sudo aplay something.wav`
 
+To use aplay without sudo, copy `.asoundrc` into `~` instead.
 
 ### Volume control
 
