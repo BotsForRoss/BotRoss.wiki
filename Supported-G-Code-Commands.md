@@ -1,6 +1,6 @@
 TODO: Fill in each section with details.
 
-* [G0 - Rapid Move](#G0---Rapid-Move)
+* [G0 - Rapid Move](#g0---rapid-move)
 * [G1 - Linear Move](#G1---Linear-Move)
 * [G2 - Circular Move, Clockwise](G2---Circular-Move,-Clockwise)
 * [G3 - Circular Move, Counter-clockwise](G3---Circular-Move,-Counter-clockwise)
