@@ -1,5 +1,25 @@
 TODO: Fill in each section with details.
 
+* [G0 - Rapid Move](#G0---Rapid-Move)
+* [G1 - Linear Move](#G1---Linear-Move)
+* [G2 - Circular Move, Clockwise](G2---Circular-Move,-Clockwise)
+* [G3 - Circular Move, Counter-clockwise](G3---Circular-Move,-Counter-clockwise)
+* [G4 - Dwell](G4---Dwell)
+* [G17 - XY Plane Select](G17---XY-Plane-Select)
+* [G18 - ZX Plane Select](G18---ZX-Plane-Select)
+* [G19 - YZ Plane Select](G19---YZ-Plane-Select)
+* [G20 - Set Units to Inches](G20---Set-Units-to-Inches)
+* [G21 - Set Units to Millimeters](G21---Set-Units-to-Millimeters)
+* [G28 - Move to Origin (Home)](G28---Move-to-Origin-(Home))
+* [G90 - Set to Absolute Positioning](G90---Set-to-Absolute-Positioning)
+* [G91 - Set to Relative Positioning](G91---Set-to-Relative-Positioning)
+* [M2 / M30 - Program End](M2-/-M30---Program-End)
+* [M72 - Play Sound](M72---Play-Sound)
+* [M84 - Disable Stepper Motors](M84---Disable-Stepper-Motors)
+* [M111 - Enable Debug Mode](M111---Enable-Debug-Mode)
+* [M114 - Get Current Position](M114---Get-Current-Position)
+* [T - Select Extruder](T---Select-Extruder)
+
 ### G0 - Rapid Move
 
 ```G-code
